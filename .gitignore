@@ -1,0 +1,8 @@
+target/
+.settings/
+.classpath
+.project
+.springBeans
+tmp/
+src/main/webapp/WEB-INF/spring/db.local.properties
+uploads/

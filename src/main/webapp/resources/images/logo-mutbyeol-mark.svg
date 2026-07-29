@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="320" viewBox="200 20 320 320" fill="none" role="img" aria-labelledby="mark-title mark-desc">
+  <title id="mark-title">뭇별 심볼</title>
+  <desc id="mark-desc">여러 별이 하나의 궤도 안에서 연결된 뭇별 심볼</desc>
+
+  <g aria-hidden="true">
+    <circle cx="360" cy="180" r="126" stroke="#F1C28D" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="560 232" stroke-dashoffset="78"/>
+    <path d="M281 118L360 180L439 118M439 118L449 218L360 180M449 218L360 252L271 218L281 118" stroke="#8FB6FF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.72"/>
+    <path d="M360 180L271 218M360 180L360 78" stroke="#F2E7DC" stroke-width="2.5" stroke-linecap="round" opacity="0.66"/>
+    <circle cx="281" cy="118" r="8" fill="#8FB6FF"/>
+    <circle cx="439" cy="118" r="7" fill="#9ED9C2"/>
+    <circle cx="449" cy="218" r="7" fill="#F1C28D"/>
+    <circle cx="271" cy="218" r="6" fill="#F2E7DC"/>
+    <circle cx="360" cy="78" r="4" fill="#F1C28D"/>
+    <path d="M360 96L372 168L444 180L372 192L360 264L348 192L276 180L348 168L360 96Z" fill="#F2E7DC"/>
+    <path d="M360 164L366 174L376 180L366 186L360 196L354 186L344 180L354 174L360 164Z" fill="#F1C28D"/>
+  </g>
+</svg>
